@@ -402,6 +402,21 @@
                 font-size: 1rem;
             }
         }
+        /* Refined biography spacing and centered final card */
+        .about-card p + p { margin-top: 1rem; }
+        .data-analysis-card {
+            grid-column: 1 / -1;
+            width: 100%;
+            max-width: 1100px;
+            justify-self: center;
+        }
+        .data-analysis-card h2 { justify-content: center; }
+        .data-analysis-card .skills-grid {
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+        }
+        @media (max-width: 768px) {
+            .data-analysis-card .skills-grid { grid-template-columns: 1fr; }
+        }
     </style>
 </head>
 <body>
@@ -440,11 +455,12 @@
 
     
         <div class="main-content">
-            <div class="card">
+            <div class="card about-card">
                 <h2><i class="fas fa-user"></i> About Me</h2>
-                <p>I'm a Software Engineering student at Western University interested in building dependable, intelligent software that makes a tangible difference. I enjoy working across the full development lifecycle, from designing APIs and databases to deploying applications in the cloud and improving the user experience.</p>
-                <p>As a Software Developer Intern at the Department of National Defence, I've gained practical experience improving internal applications and business workflows using Microsoft Power Platform and SharePoint. Outside of work, I explore AI-powered applications, cybersecurity infrastructure and full-stack engineering through projects such as Basirah and Sentinel.</p>
-                <p>I'm driven by curiosity, collaboration and the challenge of turning complex technical problems into useful, maintainable solutions. My current focus is on cloud computing, backend engineering and applied AI.</p>
+                <p>I'm a Software Engineering student at Western University with a particular interest in backend engineering, cloud infrastructure and applied artificial intelligence. What draws me to software engineering is the opportunity to take a complex problem and build something practical, reliable and useful from the ground up.</p>
+                <p>As a Software Developer Intern at the Department of National Defence, I work with Microsoft Power Platform and SharePoint-backed applications to improve internal workflows and troubleshoot software issues. This experience has taught me the importance of understanding user needs, maintaining existing systems and delivering solutions that work in real-world environments.</p>
+                <p>Beyond my professional experience, I build projects that challenge me to learn new technologies. I've deployed full-stack applications on AWS EC2, worked with REST APIs and relational databases, and contributed to Sentinel, an adaptive cybersecurity project at Western CyberSoc. My work on Basirah also reflects my interest in applying AI to meaningful problems.</p>
+                <p>I'm continually looking for opportunities to deepen my technical knowledge, collaborate with other engineers and build software that has a lasting impact.</p>
             </div>
             
             <div class="card">
@@ -495,7 +511,7 @@
                 </div>
             </div>
             
-            <div class="card">
+            <div class="card data-analysis-card">
                 <h2><i class="fas fa-chart-line"></i> Data Analysis</h2>
                 <div class="skills-grid">
                     <div class="skill-category">
