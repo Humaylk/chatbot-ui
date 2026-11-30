@@ -420,7 +420,7 @@
         <div class="header-content">
             <div class="logo">HK</div>
             <h1>Humayl Khan</h1>
-            <p class="tagline">Software Engineering Student Specializing in AI and Cloud Technologies</p>
+            <p class="tagline">Software Engineering Student at Western University | AI, Cloud &amp; Full-Stack Development</p>
             <div class="contact-info">
                 <div class="contact-item">
                     <i class="fas fa-envelope"></i>
@@ -442,8 +442,8 @@
         <div class="main-content">
             <div class="card">
                 <h2><i class="fas fa-user"></i> About Me</h2>
-                <p>A passionate coder with dreams as big as the universe; I'm a future SWE with a relentless drive to turn complex problems into elegant solutions.</p>
-                <p>Software Engineering student specializing in AI and cloud technologies with proficiency in Python, Java, and web development. Hands-on experience with machine learning platforms (IBM Cloud, Azure, AWS) and AI applications including computer vision and LLMs.</p>
+                <p>I'm a Software Engineering student at Western University with a passion for building practical software that solves real problems. My interests span artificial intelligence, cloud computing, cybersecurity and full-stack development.</p>
+                <p>Through my experience at the Department of National Defence, personal projects and collaborative engineering teams, I've developed hands-on skills in Python, Java, JavaScript, REST APIs, databases and cloud deployment. I enjoy connecting technical ideas with meaningful outcomes, from improving workflows to making information more accessible.</p>
             </div>
             
             <div class="card">
@@ -453,7 +453,7 @@
                 <p class="date">2024 - Present</p>
                 <p>BESc in Software Engineering</p>
                 <ul>
-                    <li>Western F1 Racing Club Member</li>
+                    <li>Western CyberSoc Member</li>
                     <li>Western Google Developers Society Member</li>
                 </ul>
                 
@@ -466,6 +466,15 @@
                 </ul>
             </div>
             
+            <div class="card">
+                <h2><i class="fas fa-briefcase"></i> Experience</h2>
+                <h3>Department of National Defence (DND) | IT Analyst Co-op</h3>
+                <p class="date">May 2026 - Present</p>
+                <p>Completed a full-time summer co-op and continued part-time during the academic year. Worked with Microsoft Power Platform and SharePoint-backed applications, troubleshooting inventory workflows, improving application behaviour and supporting internal business processes.</p>
+                <h3>Western CyberSoc | Sentinel Project Contributor</h3>
+                <p>Collaborate on an adaptive AI-driven cybersecurity system. Contributed to PostgreSQL schema integration, Docker Compose infrastructure, synthetic network-threat generation and Grafana monitoring dashboards. Coordinate development through Jira, GitHub pull requests and integration testing.</p>
+            </div>
+
             <div class="card">
                 <h2><i class="fas fa-code"></i> Programming Skills</h2>
                 <div class="skills-grid">
@@ -540,7 +549,7 @@
         }
         
         // Event listeners
-        viewResumeBtn.addEventListener('click', () => {
+        if (viewResumeBtn) viewResumeBtn.addEventListener('click', () => {
             setPdfSource();
             resumeModal.style.display = 'flex';
             document.body.style.overflow = 'hidden';
